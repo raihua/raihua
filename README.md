@@ -18,6 +18,3 @@
 <a href="https://www.leetcode.com/raihua" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="raihua" height="30" width="40" /></a>
 <a href="https://discord.gg/raihua" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="raihua" height="30" width="40" /></a>
 </p>
-
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=raihua&show_icons=true&theme=dracula&locale=en&layout=compact" alt="raihua" /></p>
